@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.about{
+    background-image: url(../img/about.jpg);
+    background-position: right center;
+    background-repeat: no-repeat;
+    
+    
+}
+.home{
+    background-image: url(../img/home.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right center;
+    
+}
+.homeb{
+      background-color: white;
+      width: 15%;
+}
+
+.a{
+    margin: 20px;
+    
+}
+.b{
+    margin: 20px;
+}
+.c{
+    margin: 20px;
+}
+.d{
+    margin: 20px;
+}
+p{
+    
+    font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    margin: 20px;
+
+}
+.color1{
+    color: turquoise;
+    background-color: rgba(255, 253, 253, 0.5);
+      padding-bottom: 20px;
+    font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 30px;
+  margin: 20px;
+      
+}
+.color2{
+    color: turquoise;
+    background-color: rgba(238, 238, 238, 0.5);
+     padding-bottom: 20px;
+     padding-top: 20px;
+      
+}
+.color3{
+    color: turquoise;
+    background-color: rgba(255, 253, 253, 0.5);
+      padding-bottom: 20px;
+     padding-top: 20px;
+      font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 30px;
+  margin: 20px;
+}
+.color4{
+    color: turquoise;
+    background-color: rgba(255, 255, 255, 0.5);
+      padding-bottom: 20px;
+     padding-top: 20px;}
+      
+h1{
+   font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 30px;
+  margin: 20px;
+  
+}
+
+.twist{
+    margin-bottom: 150px ;
+    margin-top: 150px;
+    font-size: 200px;
+    color: black;
+    background-color: rgba(255, 253, 253, 0.5);
+      padding-bottom: 20px;
+     padding-top: 20px;
+     font-weight: bold;
+     
+}
+.emilia{
+  margin-top: 175px;
+  color: rgb(67, 65, 65);
+  font-size: 25px ;
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+
+  
+}
+h3{
+    font-family: "Raleway";
+    margin-left: 20px;
+    margin-bottom: 20px;
+
+}
+ol{
+    margin: 20px;
+}
+.video{
+    width: 800px;
+    height: 500px;
+  
+}
+.nombres{
+    color: turquoise;
+}
+
+.aboutemilia{
+    font-family: "Raleway", sans-serif;
+}
+
+.twister{
+    font-size: 70px;
+}
+.contacto{
+    font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
